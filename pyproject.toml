@@ -1,0 +1,16 @@
+[project]
+name = "instagram-direct-autoreply"
+version = "1.0.0"
+description = "Автоответы в Instagram Direct и передача заявок менеджеру в Telegram и Google Таблицу"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
