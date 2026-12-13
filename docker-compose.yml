@@ -1,0 +1,11 @@
+services:
+  direct-bot:
+    build: .
+    env_file: .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config:ro
+      # - ./credentials.json:/app/credentials.json:ro   # сервисный аккаунт Google
+    restart: unless-stopped
